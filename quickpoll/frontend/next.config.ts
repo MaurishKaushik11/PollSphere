@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    root: "c:/Users/HP/Desktop/PollSphere/quickpoll/frontend"
+  }
 };
 
 export default nextConfig;
